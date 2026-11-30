@@ -25,7 +25,7 @@ jobs:
 
       - name: Build mod
   working-directory: eternal-jesus-personal
-  run: gradle build --no-daemon
+path: eternal-jesus-personal/build/libs/*.jar
 
       - uses: actions/upload-artifact@v4
         with:
