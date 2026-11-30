@@ -24,11 +24,11 @@ jobs:
           gradle-version: "9.4.1"
 
       - name: Build mod
-        working-directory: eternal-jesus-neoforge-26.1.2-personal/eternal-jesus-personal
-        run: gradle build --no-daemon
+  working-directory: eternal-jesus-personal
+  run: gradle build --no-daemon
 
       - uses: actions/upload-artifact@v4
         with:
           name: eternal-jesus-jar
-          path: eternal-jesus-neoforge-26.1.2-personal/eternal-jesus-personal/build/libs/*.jar
+          path: eternal-jesus-personal/build/libs/*.jar
           if-no-files-found: error
