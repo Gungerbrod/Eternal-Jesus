@@ -1,0 +1,12 @@
+{
+  "jesus_bell": {
+    "sounds": [
+      { "name": "eternaljesus:jesus_bell" }
+    ]
+  },
+  "tick_tock": {
+    "sounds": [
+      { "name": "eternaljesus:tick_tock", "stream": true }
+    ]
+  }
+}
